@@ -1,8 +1,8 @@
 # Etudiante à l'ecole 42
 
-En reconversion vers l’informatique, j’ai intégré l’école 42 où j’ai appris à coder en C et C++, à comprendre les systèmes UNIX, le réseau et virtualisation.
-Ce parcours m’a permis de développer des compétences techniques solides, mais aussi des soft skills essentiels : autonomie, rigueur, résolution de problèmes, travail en équipe et résilience face à la complexité.
-Mon objectif après le tronc commun est de me spécialiser en administration système et cybersécurité, afin d’obtenir le titre RNCP niveau 7 (Bac+5).
+En reconversion vers l'informatique, j'ai intégré l'école 42 où j'ai appris à coder en C et C++, à comprendre les systèmes UNIX, le réseau et virtualisation.
+Ce parcours m'a permis de développer des compétences techniques solides, mais aussi des soft skills essentiels : autonomie, rigueur, résolution de problèmes, travail en équipe et résilience face à la complexité.
+Mon objectif après le tronc commun est de me spécialiser en administration système et cybersécurité, afin d'obtenir le titre RNCP niveau 7 (Bac+5).
 
 ## 🛠️ Stack technique
 
